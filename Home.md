@@ -8,4 +8,4 @@ It is highly recommended that you read the [Falcon2 FAQ page](https://github.com
 
 ## Further help
 
-There is a mailing list for Falcon2-VR on [issues](http://groups.google.com/group/falcon2-users). 
+There is a mailing list for Falcon2-VR on [issues](https://github.com/bigict/falcon2/issues). 
